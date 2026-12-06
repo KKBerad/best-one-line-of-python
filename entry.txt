@@ -1,0 +1,1 @@
+flat = lambda x: [y for v in x for y in (flat(v) if isinstance(v, list) else [v])]
